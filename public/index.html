@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishAware - Cyber Security Awareness</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Phish<span>Aware</span></div>
+        <button id="menuBtn" aria-label="Toggle menu">☰</button>
+        <nav id="nav">
+            <a href="#home">Home</a>
+            <a href="#types">Phishing Types</a>
+            <a href="#identify">Identify</a>
+            <a href="#demo">Demo</a>
+            <a href="#tips">Security Tips</a>
+            <a href="#quiz">Quiz</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div>
+            <p class="tag">CYBER SECURITY AWARENESS PROGRAM</p>
+            <h1>Think Before <span>You Click!</span></h1>
+            <p>
+                Learn how to identify phishing attacks, recognize
+                suspicious emails and protect your personal information.
+            </p>
+            <a href="#types" class="btn">Start Learning →</a>
+        </div>
+        <div class="hero-card">
+            <div class="shield">🛡️</div>
+            <h2>Stay Safe Online</h2>
+            <p>Recognize threats. Protect your identity.</p>
+            <div class="safe">✓ Security Awareness</div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div>
+            <h2>01</h2>
+            <p>Learn Phishing</p>
+        </div>
+        <div>
+            <h2>02</h2>
+            <p>Identify Threats</p>
+        </div>
+        <div>
+            <h2>03</h2>
+            <p>Stay Protected</p>
+        </div>
+        <div>
+            <h2>04</h2>
+            <p>Test Knowledge</p>
+        </div>
+    </section>
+
+    <section class="section" id="types">
+        <div class="heading">
+            <p class="tag">01 / UNDERSTAND THE THREAT</p>
+            <h2>Types of Phishing Attacks</h2>
+            <p>Learn about common methods used by cybercriminals.</p>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <div class="icon">📧</div>
+                <h3>Email Phishing</h3>
+                <p>Fake emails pretending to come from trusted organizations to steal personal information.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📱</div>
+                <h3>Smishing</h3>
+                <p>Fraudulent SMS messages containing suspicious links or requests.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">☎️</div>
+                <h3>Vishing</h3>
+                <p>Fraudulent phone calls used to obtain passwords, banking details or verification codes.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎯</div>
+                <h3>Spear Phishing</h3>
+                <p>Targeted phishing messages designed for a specific individual or organization.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section light" id="identify">
+        <div class="heading">
+            <p class="tag">02 / DETECT THE SIGNS</p>
+            <h2>How to Identify Phishing Emails</h2>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>⚠️ Urgent Messages</h3>
+                <p>Messages that demand immediate action or threaten account closure.</p>
+            </div>
+
+            <div class="card">
+                <h3>📩 Fake Sender</h3>
+                <p>Check the complete sender email address and domain carefully.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔗 Suspicious Links</h3>
+                <p>Unexpected links may redirect you to fraudulent websites.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔐 Password Requests</h3>
+                <p>Be suspicious of requests for passwords, OTPs and banking details.</p>
+            </div>
+        </div>
+
+        <div class="email-box">
+            <div class="email-header">TRAINING EXAMPLE — NOT A REAL EMAIL</div>
+            <h3>⚠️ Account Security Alert</h3>
+            <p><b>From:</b> security-alert@example.invalid</p>
+            <p><b>Subject:</b> Urgent! Verify Your Account</p>
+            <hr>
+            <p>Hello User,</p>
+            <p>Your account may be restricted. Verify your information immediately.</p>
+            <p class="fake-link">[Example suspicious link — do not visit]</p>
+            <div class="warning">Warning signs: Urgency, generic greeting and unexpected link.</div>
+        </div>
+    </section>
+
+    <section class="section" id="demo">
+        <div class="heading">
+            <p class="tag">03 / SAFE PRACTICE</p>
+            <h2>Fake Login Page Awareness</h2>
+            <p>Learn to recognize suspicious login pages using this disabled training mockup.</p>
+        </div>
+
+        <div class="demo-box">
+            <h3>Example Portal</h3>
+            <p class="warning">TRAINING MOCKUP — NOT A REAL LOGIN</p>
+
+            <label>Email Address</label>
+            <input type="text" disabled placeholder="Demo only">
+
+            <label>Password</label>
+            <input type="password" disabled placeholder="No password collected">
+
+            <button disabled>Login Disabled</button>
+
+            <p>This demonstration does not collect or store credentials.</p>
+        </div>
+
+        <div class="card">
+            <h3>How to identify fake login pages?</h3>
+            <ul>
+                <li>Check the website domain.</li>
+                <li>Look for spelling mistakes.</li>
+                <li>Never share OTPs.</li>
+                <li>Use official websites and applications.</li>
+            </ul>
+            <button class="btn" id="revealBtn">Show Warning Signs</button>
+            <p id="demoResult"></p>
+        </div>
+    </section>
+
+    <section class="section light" id="social">
+        <div class="heading">
+            <p class="tag">04 / SOCIAL ENGINEERING</p>
+            <h2>Common Social Engineering Techniques</h2>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>⏰ Urgency</h3>
+                <p>Creating pressure to make people act without verification.</p>
+            </div>
+            <div class="card">
+                <h3>👔 Authority</h3>
+                <p>Pretending to be a manager, bank employee or official.</p>
+            </div>
+            <div class="card">
+                <h3>❤️ Trust</h3>
+                <p>Using familiar names and relationships to gain confidence.</p>
+            </div>
+            <div class="card">
+                <h3>🎁 Rewards</h3>
+                <p>Offering fake prizes or rewards to attract victims.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="tips">
+        <div class="heading">
+            <p class="tag">05 / PROTECT YOURSELF</p>
+            <h2>Practical Security Tips</h2>
+        </div>
+
+        <div class="tips-box">
+            <label><input type="checkbox"> Verify the sender's email address.</label>
+            <label><input type="checkbox"> Avoid clicking unknown links.</label>
+            <label><input type="checkbox"> Never share passwords or OTPs.</label>
+            <label><input type="checkbox"> Enable Multi-Factor Authentication.</label>
+            <label><input type="checkbox"> Use strong and unique passwords.</label>
+            <label><input type="checkbox"> Keep software and devices updated.</label>
+            <label><input type="checkbox"> Report suspicious emails and messages.</label>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+            <p id="progressText">0 of 7 safety practices completed.</p>
+        </div>
+    </section>
+
+    <section class="section light" id="quiz">
+        <div class="heading">
+            <p class="tag">06 / TEST YOUR KNOWLEDGE</p>
+            <h2>Phishing Awareness Quiz</h2>
+            <p>Answer all five questions and check your score.</p>
+        </div>
+
+        <div class="quiz-box">
+            <div class="quiz-top">
+                <span id="questionNumber">Question 1 of 5</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress">
+                <div id="quizProgress"></div>
+            </div>
+
+            <h3 id="question"></h3>
+            <div id="options"></div>
+            <p id="feedback"></p>
+
+            <button class="btn" id="nextBtn" disabled>Next Question →</button>
+            <button class="restart" id="restartBtn">Restart Quiz</button>
+
+            <div id="result"></div>
+        </div>
+    </section>
+
+    <section class="final-section">
+        <h2>Stay Alert. Stay Protected.</h2>
+        <p>Think carefully, verify independently and stay safe online.</p>
+        <a href="#home" class="btn">Back to Top ↑</a>
+    </section>
+
+    <footer>
+        <h3>PhishAware</h3>
+        <p>Cyber Security Internship - Task 2</p>
+        <p>Educational project. All examples are fictional.</p>
+    </footer>
+
+</body>
+
+</html>
